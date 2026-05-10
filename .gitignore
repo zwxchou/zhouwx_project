@@ -26,3 +26,5 @@ Thumbs.db
 
 #法规文件
 docs/
+
+*.log
