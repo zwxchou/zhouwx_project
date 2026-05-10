@@ -1,0 +1,4 @@
+# Optional OCR dependencies for scanned PDF ingestion with PaddleOCR.
+# For GPU builds or specific CUDA versions, follow PaddlePaddle's official install selector.
+paddlepaddle
+paddleocr
